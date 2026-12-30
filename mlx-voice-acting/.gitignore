@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ruff_cache/
+weights/
+adapters/
+*.wav
+*.flac
+*.json
+*.safetensors
